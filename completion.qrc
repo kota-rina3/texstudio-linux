@@ -519,6 +519,7 @@
 <file>completion/bytefield.cwl</file>
 <file>completion/byzantinemusic.cwl</file>
 <file>completion/cabin.cwl</file>
+<file>completion/cadcube.cwl</file>
 <file>completion/cahierprof.cwl</file>
 <file>completion/caladea.cwl</file>
 <file>completion/calcage.cwl</file>
@@ -1094,10 +1095,12 @@
 <file>completion/codebox.cwl</file>
 <file>completion/codedescribe.cwl</file>
 <file>completion/codehigh.cwl</file>
+<file>completion/codehighlight.cwl</file>
 <file>completion/code-link.cwl</file>
 <file>completion/codelisting.cwl</file>
 <file>completion/codemwe.cwl</file>
 <file>completion/codesection.cwl</file>
+<file>completion/codeverbatim.cwl</file>
 <file>completion/coelacanth.cwl</file>
 <file>completion/coffeestains.cwl</file>
 <file>completion/collargs.cwl</file>
@@ -1281,6 +1284,7 @@
 <file>completion/democodetools.cwl</file>
 <file>completion/derivative.cwl</file>
 <file>completion/desclist.cwl</file>
+<file>completion/devicon.cwl</file>
 <file>completion/dgruyter.cwl</file>
 <file>completion/dhua.cwl</file>
 <file>completion/dhucsfn.cwl</file>
@@ -1734,6 +1738,7 @@
 <file>completion/fp-snap.cwl</file>
 <file>completion/fp-trigo.cwl</file>
 <file>completion/fp-upn.cwl</file>
+<file>completion/framecite.cwl</file>
 <file>completion/framed.cwl</file>
 <file>completion/frcursive.cwl</file>
 <file>completion/freealign.cwl</file>
@@ -2144,6 +2149,7 @@
 <file>completion/keyvaltable.cwl</file>
 <file>completion/Kinigcap.cwl</file>
 <file>completion/kix.cwl</file>
+<file>completion/kleinbottle.cwl</file>
 <file>completion/knitting.cwl</file>
 <file>completion/knowledge.cwl</file>
 <file>completion/knufakelogo.cwl</file>
@@ -2222,6 +2228,7 @@
 <file>completion/lccaps.cwl</file>
 <file>completion/lcd.cwl</file>
 <file>completion/lcg.cwl</file>
+<file>completion/lc-visualizer.cwl</file>
 <file>completion/leading.cwl</file>
 <file>completion/leadsheets.cwl</file>
 <file>completion/lecturer.cwl</file>
@@ -2284,6 +2291,7 @@
 <file>completion/linsys.cwl</file>
 <file>completion/lips.cwl</file>
 <file>completion/lipsum.cwl</file>
+<file>completion/lisnoti.cwl</file>
 <file>completion/lisp-mod-fpnum.cwl</file>
 <file>completion/lisp-mod-l3regex.cwl</file>
 <file>completion/lisp-on-tex.cwl</file>
@@ -2341,6 +2349,7 @@
 <file>completion/lstfiracode.cwl</file>
 <file>completion/lstlinebgrd.cwl</file>
 <file>completion/lt3luabridge.cwl</file>
+<file>completion/lt3matrix.cwl</file>
 <file>completion/ltablex.cwl</file>
 <file>completion/ltcaption.cwl</file>
 <file>completion/ltj-base.cwl</file>
@@ -2521,6 +2530,7 @@
 <file>completion/mathswap.cwl</file>
 <file>completion/mathtime.cwl</file>
 <file>completion/mathtools.cwl</file>
+<file>completion/mathwrap.cwl</file>
 <file>completion/matlab-prettifier.cwl</file>
 <file>completion/matrixdiagrams.cwl</file>
 <file>completion/mattens.cwl</file>
@@ -2724,6 +2734,7 @@
 <file>completion/ncctitle.cwl</file>
 <file>completion/ncctitlepage.cwl</file>
 <file>completion/nchairx.cwl</file>
+<file>completion/ncolumn.cwl</file>
 <file>completion/needspace.cwl</file>
 <file>completion/neo-euler.cwl</file>
 <file>completion/nestquot.cwl</file>
@@ -3693,6 +3704,7 @@
 <file>completion/stex-tikzinput.cwl</file>
 <file>completion/stfloats.cwl</file>
 <file>completion/stickstootext.cwl</file>
+<file>completion/stickyflow.cwl</file>
 <file>completion/stix2.cwl</file>
 <file>completion/stmaryrd.cwl</file>
 <file>completion/stocksize.cwl</file>
@@ -3807,6 +3819,8 @@
 <file>completion/TangramTikz.cwl</file>
 <file>completion/tascmac.cwl</file>
 <file>completion/tasks.cwl</file>
+<file>completion/tblnotes.cwl</file>
+<file>completion/tcbnestbreak.cwl</file>
 <file>completion/tcbpagefootnote.cwl</file>
 <file>completion/tcolorbox.cwl</file>
 <file>completion/tcolorboxlibraryall.cwl</file>
@@ -4025,6 +4039,7 @@
 <file>completion/tikzlibraryfill.rhombus.cwl</file>
 <file>completion/tikzlibraryfit.cwl</file>
 <file>completion/tikzlibraryfixedpointarithmetic.cwl</file>
+<file>completion/tikzlibraryflorilegium.cwl</file>
 <file>completion/tikzlibraryfolding.cwl</file>
 <file>completion/tikzlibraryfpu.cwl</file>
 <file>completion/tikzlibrarygraphdrawing.cwl</file>
@@ -4205,6 +4220,7 @@
 <file>completion/todonotes.cwl</file>
 <file>completion/tokcycle.cwl</file>
 <file>completion/tokenizer.cwl</file>
+<file>completion/tokglobalstack.cwl</file>
 <file>completion/tokmap.cwl</file>
 <file>completion/tokstools.cwl</file>
 <file>completion/tolkienfonts.cwl</file>
@@ -4233,6 +4249,7 @@
 <file>completion/trajan.cwl</file>
 <file>completion/tram.cwl</file>
 <file>completion/tramlines.cwl</file>
+<file>completion/transcript.cwl</file>
 <file>completion/translations.cwl</file>
 <file>completion/translator.cwl</file>
 <file>completion/transparent.cwl</file>
@@ -4384,6 +4401,7 @@
 <file>completion/vertbars.cwl</file>
 <file>completion/vgrid.cwl</file>
 <file>completion/vhistory.cwl</file>
+<file>completion/vicent.cwl</file>
 <file>completion/vietnam.cwl</file>
 <file>completion/viking.cwl</file>
 <file>completion/virginialake.cwl</file>
@@ -4392,6 +4410,7 @@
 <file>completion/vntex.cwl</file>
 <file>completion/volumes.cwl</file>
 <file>completion/vowel.cwl</file>
+<file>completion/vowelchart.cwl</file>
 <file>completion/vpe.cwl</file>
 <file>completion/vplref.cwl</file>
 <file>completion/vrbexin.cwl</file>
@@ -4425,6 +4444,7 @@
 <file>completion/wordlike.cwl</file>
 <file>completion/worksheet.cwl</file>
 <file>completion/worldflags.cwl</file>
+<file>completion/wrapblock.cwl</file>
 <file>completion/wrapfig2.cwl</file>
 <file>completion/wrapfig.cwl</file>
 <file>completion/wrapstuff.cwl</file>

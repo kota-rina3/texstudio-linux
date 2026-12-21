@@ -1,6 +1,9 @@
-# For geometry v6.1 (2026/11/03) by Hideo Umeki.
+# For geometry v6.3 (2026/11/03) by Hideo Umeki.
 # URL: https://ctan.org/pkg/geometry
 # Created by Brian Schubert (2021/08/03)
+
+#include:keyval
+#include:ifvtex
 
 ## User Interface (section 4)
 \geometry{options%keyvals}
@@ -204,6 +207,7 @@ xdvipdfmx
 ## Other options (section 5.7) (not available for \newgeometry)
 #keyvals:\geometry,\usepackage/geometry#c
 verbose#true,false
+logunit=%<unit%>
 reset#true,false
 mag=%<magnification%>
 truedimen#true,false
